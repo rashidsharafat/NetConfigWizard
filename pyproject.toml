@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netconfigwizard"
+version = "0.1.0"
+description = "Interactive Cisco configuration utility"
+authors = [
+    { name = "Rashid Sharafat", email = "rashid.sharafat@orioleone.com" },
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "netmiko",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/rashidsharafat/NetConfigWizard"
+
+[tool.setuptools.packages.find]
+where = ["netconfigwizard"]
+exclude = ["tests*"]
